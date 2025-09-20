@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-20T01:11:38 IST" name="sd.FrameWorkTest" finished-at="2025-09-20T01:12:07 IST" duration-ms="28445">
+    <groups>
+    </groups>
+    <test started-at="2025-09-20T01:11:38 IST" name="Command line test" finished-at="2025-09-20T01:12:07 IST" duration-ms="28445">
+      <class name="sd.FrameWorkTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:sd.FrameWorkTest@564fabc8]" started-at="2025-09-20T01:11:31 IST" name="beforeSuite" finished-at="2025-09-20T01:11:38 IST" duration-ms="7493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:sd.FrameWorkTest@564fabc8]" started-at="2025-09-20T01:11:39 IST" name="beforeMethod" finished-at="2025-09-20T01:11:53 IST" duration-ms="14194" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="preSetup()[pri:0, instance:sd.FrameWorkTest@564fabc8]" started-at="2025-09-20T01:11:53 IST" name="preSetup" finished-at="2025-09-20T01:11:53 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preSetup -->
+        <test-method signature="browserTest(java.util.HashMap)[pri:0, instance:sd.FrameWorkTest@564fabc8]" started-at="2025-09-20T01:11:53 IST" name="browserTest" data-provider="getData" finished-at="2025-09-20T01:12:01 IST" duration-ms="7624" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{name=atest}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserTest -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:sd.FrameWorkTest@564fabc8]" started-at="2025-09-20T01:12:01 IST" name="beforeMethod" finished-at="2025-09-20T01:12:01 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="preSetup()[pri:0, instance:sd.FrameWorkTest@564fabc8]" started-at="2025-09-20T01:12:01 IST" name="preSetup" finished-at="2025-09-20T01:12:01 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preSetup -->
+        <test-method signature="browserTest(java.util.HashMap)[pri:0, instance:sd.FrameWorkTest@564fabc8]" started-at="2025-09-20T01:12:01 IST" name="browserTest" data-provider="getData" finished-at="2025-09-20T01:12:07 IST" duration-ms="6047" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{name=btest}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserTest -->
+        <test-method is-config="true" signature="AfterSuite()[pri:0, instance:sd.FrameWorkTest@564fabc8]" started-at="2025-09-20T01:12:07 IST" name="AfterSuite" finished-at="2025-09-20T01:12:07 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AfterSuite -->
+      </class> <!-- sd.FrameWorkTest -->
+    </test> <!-- Command line test -->
+  </suite> <!-- sd.FrameWorkTest -->
+</testng-results>

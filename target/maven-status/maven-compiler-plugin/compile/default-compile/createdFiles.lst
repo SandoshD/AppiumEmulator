@@ -1,0 +1,10 @@
+pages\GeneralStore.class
+sd\GenericWrapper.class
+sd\AccessElement.class
+sd\ElementAccess.class
+sd\ServiceManager.class
+sd\ExtentReportCustomListener.class
+sd\ExtentReportManager.class
+sd\Utlis$1.class
+sd\AppiumDriverManager.class
+sd\Utlis.class
